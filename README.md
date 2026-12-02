@@ -1,6 +1,6 @@
-<p align="center">
-  <img src="assets/banner.png" alt="Technomancer - a suit that runs the programs you write" width="100%">
-</p>
+<h1 align="center">Technomancer</h1>
+
+<p align="center">A suit that runs the programs you write</p>
 
 <p align="center">
   <img alt="Minecraft" src="https://img.shields.io/badge/minecraft-26.2-00d6ff?style=for-the-badge&labelColor=0a0e14">
